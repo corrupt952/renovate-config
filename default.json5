@@ -17,11 +17,11 @@
   timezone: "Asia/Tokyo",
 
   // https://docs.renovatebot.com/key-concepts/scheduling/
-  // Full-day Monday window. The built-in `schedule:weekly` / `schedule:earlyMondays`
+  // Full-day weekday window. The built-in `schedule:weekly` / `schedule:earlyMondays`
   // only allows PRs in a narrow early-morning window, which the Mend-hosted
-  // scheduler routinely misses and silently skips for a week
+  // scheduler routinely misses and silently skips
   // (renovatebot/renovate#35532).
-  schedule: ["on monday"],
+  schedule: ["every weekday"],
 
   // Automerge
   // automergeStrategy is intentionally omitted: it is silently ignored when
